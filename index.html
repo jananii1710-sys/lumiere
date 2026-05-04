@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière — Fine Dining</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">Lumière</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#booking">Reservations</a></li>
+      <li><a href="#feedback">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="grain"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-pre reveal">Est. 2008 · Paris · Fine Dining</p>
+      <h1 class="hero-title reveal">
+        <span>Where Taste</span>
+        <em>Becomes Art</em>
+      </h1>
+      <p class="hero-sub reveal">An experience crafted through fire, patience, and passion.</p>
+      <div class="hero-btns reveal">
+        <a href="#booking" class="btn-gold">Reserve a Table</a>
+        <a href="#menu" class="btn-ghost">Explore Menu</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="section-inner about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img-card">
+          <div class="about-img-inner" style="background:linear-gradient(135deg,#1a1008 0%,#3a2510 100%);">
+            <div class="chef-icon">
+              <i class="fa-solid fa-star" style="font-size:5rem;color:var(--gold);opacity:0.15;"></i>
+              <p style="color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:2rem;margin-top:1rem;">Chef's Table</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-badge">
+          <span>20+</span>
+          <small>Years of Excellence</small>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">A Legacy of <em>Flavor & Grace</em></h2>
+        <p class="about-desc">Born from a dream in the cobblestone lanes of Paris, Lumière has always believed that a meal is more than sustenance — it is memory, emotion, and art. Our chefs source only the finest seasonal ingredients, weaving classical French technique with bold global inspiration.</p>
+        <p class="about-desc">Every plate that leaves our kitchen carries a story. Every guest who walks through our doors becomes part of ours.</p>
+        <div class="about-stats">
+          <div class="stat"><strong>120+</strong><span>Menu Items</span></div>
+          <div class="stat"><strong>3</strong><span>Michelin Stars</span></div>
+          <div class="stat"><strong>40k+</strong><span>Happy Guests</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services dark-section" id="services">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="section-label light">What We Offer</p>
+        <h2 class="section-title light">Our <em>Services</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-utensils"></i></div>
+          <h3>Fine Dining</h3>
+          <p>Immerse yourself in an orchestrated tasting experience with seasonal tasting menus, curated by our head chef.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-champagne-glasses"></i></div>
+          <h3>Private Events</h3>
+          <p>Host unforgettable celebrations in our elegantly appointed private dining rooms, tailored to your vision.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Catering</h3>
+          <p>Bring the Lumière experience to your venue. We cater weddings, galas, and corporate events with full service.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-wine-glass"></i></div>
+          <h3>Wine Pairing</h3>
+          <p>Our sommelier curates the perfect bottle for your meal from a cellar of over 800 fine world wines.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-cake-candles"></i></div>
+          <h3>Pastry Atelier</h3>
+          <p>Custom cakes and dessert sculptures crafted by our pastry team for any occasion, made to order.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+          <h3>Cooking Classes</h3>
+          <p>Join our Saturday masterclasses and learn the secrets of French cuisine directly from our chefs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu-section" id="menu">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="section-label">Taste the Season</p>
+        <h2 class="section-title">Our <em>Menu</em></h2>
+      </div>
+      <div class="menu-tabs reveal">
+        <button class="tab-btn active" data-tab="starters">Starters</button>
+        <button class="tab-btn" data-tab="mains">Mains</button>
+        <button class="tab-btn" data-tab="desserts">Desserts</button>
+        <button class="tab-btn" data-tab="drinks">Drinks</button>
+      </div>
+      <div class="menu-content">
+        <div class="menu-tab-panel active" id="tab-starters">
+          <div class="menu-grid">
+            <div class="menu-item reveal"><div class="mi-left"><h4>Foie Gras Torchon</h4><p>Brioche toast, fig jam, micro herbs</p></div><span class="price">₹2,400</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Seared Scallops</h4><p>Cauliflower purée, crispy capers, truffle oil</p></div><span class="price">₹2,100</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Burrata & Heritage Tomato</h4><p>Basil oil, aged balsamic, fleur de sel</p></div><span class="price">₹1,600</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Mushroom Velouté</h4><p>Porcini cream, truffle shavings, sourdough croutons</p></div><span class="price">₹1,200</span></div>
+          </div>
+        </div>
+        <div class="menu-tab-panel" id="tab-mains">
+          <div class="menu-grid">
+            <div class="menu-item reveal"><div class="mi-left"><h4>Duck Confit</h4><p>Lentil cassoulet, orange reduction, crispy skin</p></div><span class="price">₹3,800</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Wagyu Tenderloin</h4><p>Bone marrow butter, pommes dauphine, jus</p></div><span class="price">₹6,500</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Pan-Seared Sea Bass</h4><p>Saffron beurre blanc, fennel, tomato confit</p></div><span class="price">₹3,200</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Truffle Risotto</h4><p>Aged parmesan, black truffle, herbs</p></div><span class="price">₹2,800</span></div>
+          </div>
+        </div>
+        <div class="menu-tab-panel" id="tab-desserts">
+          <div class="menu-grid">
+            <div class="menu-item reveal"><div class="mi-left"><h4>Chocolate Fondant</h4><p>Valrhona chocolate, vanilla bean ice cream</p></div><span class="price">₹900</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Crème Brûlée</h4><p>Classic vanilla, caramelised sugar crust</p></div><span class="price">₹750</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Île Flottante</h4><p>Poached meringue, crème anglaise, praline</p></div><span class="price">₹800</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Tarte Tatin</h4><p>Caramelised apple, crème fraîche, cinnamon</p></div><span class="price">₹850</span></div>
+          </div>
+        </div>
+        <div class="menu-tab-panel" id="tab-drinks">
+          <div class="menu-grid">
+            <div class="menu-item reveal"><div class="mi-left"><h4>Château Margaux 2015</h4><p>Bordeaux, France — Full-bodied, velvety</p></div><span class="price">₹18,000</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Dom Pérignon Blanc</h4><p>Champagne, France — Crisp, floral</p></div><span class="price">₹22,000</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Signature Lumière</h4><p>Gold leaf gin, elderflower, yuzu foam</p></div><span class="price">₹1,400</span></div>
+            <div class="menu-item reveal"><div class="mi-left"><h4>Artisan Pour-Over</h4><p>Single-origin Ethiopian, hand-brewed</p></div><span class="price">₹650</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFERS -->
+  <section class="section offers dark-section" id="offers">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="section-label light">Limited Time</p>
+        <h2 class="section-title light">Special <em>Offers</em></h2>
+      </div>
+      <div class="offers-grid">
+        <div class="offer-card reveal">
+          <div class="offer-badge">Weekend Special</div>
+          <h3>Tasting Menu for Two</h3>
+          <p>7-course chef's tasting with paired wines. An evening you'll never forget.</p>
+          <div class="offer-price"><span class="old-price">₹12,000</span><span class="new-price">₹8,999</span></div>
+          <a href="#booking" class="btn-gold small">Book Now</a>
+        </div>
+        <div class="offer-card featured reveal">
+          <div class="offer-badge gold-badge">Most Popular</div>
+          <h3>Sunday Brunch Experience</h3>
+          <p>Free-flowing champagne, live jazz, à la carte brunch from 11am to 3pm.</p>
+          <div class="offer-price"><span class="new-price">₹3,500 <small>per person</small></span></div>
+          <a href="#booking" class="btn-gold small">Reserve</a>
+        </div>
+        <div class="offer-card reveal">
+          <div class="offer-badge">Date Night</div>
+          <h3>Candlelit Dinner Package</h3>
+          <p>3-course dinner, floral arrangement, personalised menu card, and a bottle of rosé.</p>
+          <div class="offer-price"><span class="old-price">₹6,000</span><span class="new-price">₹4,499</span></div>
+          <a href="#booking" class="btn-gold small">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section booking-section" id="booking">
+    <div class="section-inner booking-grid">
+      <div class="booking-text reveal">
+        <p class="section-label">Reserve Your Evening</p>
+        <h2 class="section-title">Make a <em>Reservation</em></h2>
+        <p>Every great evening begins with a reservation. Let us know your occasion and we'll create something extraordinary.</p>
+        <div class="booking-info">
+          <p><i class="fa-regular fa-clock"></i> Mon–Sun: 12pm – 11pm</p>
+          <p><i class="fa-solid fa-phone"></i> +91 44 2345 6789</p>
+          <p><i class="fa-solid fa-envelope"></i> reserve@lumiere.com</p>
+        </div>
+      </div>
+      <form class="booking-form reveal" id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Jean Dupont" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Date</label>
+            <input type="date" required />
+          </div>
+          <div class="form-group">
+            <label>Time</label>
+            <select>
+              <option>12:00 PM</option>
+              <option>1:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option>9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Guests</label>
+            <select>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5+ Guests</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Occasion</label>
+            <select>
+              <option>Dinner</option>
+              <option>Birthday</option>
+              <option>Anniversary</option>
+              <option>Business Lunch</option>
+              <option>Proposal</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group full">
+          <label>Special Requests</label>
+          <textarea placeholder="Allergies, seating preference, surprises..."></textarea>
+        </div>
+        <button type="submit" class="btn-gold full-width">Confirm Reservation</button>
+        <div class="form-success" id="bookingSuccess">
+          <i class="fa-solid fa-circle-check"></i> Your table is reserved! We'll confirm via email.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FEEDBACK -->
+  <section class="section feedback dark-section" id="feedback">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="section-label light">Guest Voices</p>
+        <h2 class="section-title light">What They <em>Say</em></h2>
+      </div>
+      <div class="reviews-track">
+        <div class="reviews-wrapper" id="reviewsWrapper">
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"An absolutely transcendent experience. The wagyu tenderloin was unlike anything I've ever tasted. We'll be back for every anniversary."</p>
+            <div class="reviewer"><div class="reviewer-avatar">A</div><div><strong>Ananya R.</strong><small>Chennai</small></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The Sunday brunch with live jazz was pure magic. The champagne flowed, the food was impeccable. Lumière is our new favourite spot."</p>
+            <div class="reviewer"><div class="reviewer-avatar">M</div><div><strong>Marco L.</strong><small>Milan</small></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"I proposed here and she said yes! The staff arranged everything perfectly — flowers, candles, our initials on the menu card. Magical."</p>
+            <div class="reviewer"><div class="reviewer-avatar">R</div><div><strong>Rohan S.</strong><small>Mumbai</small></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★☆</div>
+            <p>"The tasting menu took us on a journey across continents. Every course was a surprise. The sommelier's wine picks were extraordinary."</p>
+            <div class="reviewer"><div class="reviewer-avatar">P</div><div><strong>Priya K.</strong><small>Bangalore</small></div></div>
+          </div>
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Worth every rupee. The crème brûlée is the best I've had outside of Paris. The ambience is intimate and the service is flawless."</p>
+            <div class="reviewer"><div class="reviewer-avatar">S</div><div><strong>Siddharth N.</strong><small>Hyderabad</small></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="review-controls">
+        <button id="prevReview" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="review-dots" id="reviewDots"></div>
+        <button id="nextReview" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+      </div>
+
+      <!-- Leave a Review -->
+      <div class="leave-review reveal">
+        <h3>Share Your Experience</h3>
+        <form id="feedbackForm">
+          <div class="star-rating" id="starRating">
+            <span data-val="1">★</span><span data-val="2">★</span>
+            <span data-val="3">★</span><span data-val="4">★</span><span data-val="5">★</span>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Name</label><input type="text" placeholder="Your Name" /></div>
+            <div class="form-group"><label>Email</label><input type="email" placeholder="you@example.com" /></div>
+          </div>
+          <div class="form-group full">
+            <label>Your Review</label>
+            <textarea placeholder="Tell us about your experience..."></textarea>
+          </div>
+          <button type="submit" class="btn-gold">Submit Review</button>
+          <div class="form-success" id="feedbackSuccess">
+            <i class="fa-solid fa-circle-check"></i> Thank you for your feedback!
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-inner contact-grid">
+      <div class="contact-info reveal">
+        <p class="section-label">Find Us</p>
+        <h2 class="section-title">Get In <em>Touch</em></h2>
+        <div class="contact-details">
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div><strong>Address</strong><p>12 Rue de la Lumière, Nungambakkam, Chennai — 600034</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div><strong>Phone</strong><p>+91 44 2345 6789</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div><strong>Email</strong><p>hello@lumiere.com</p></div>
+          </div>
+          <div class="contact-item">
+            <i class="fa-regular fa-clock"></i>
+            <div><strong>Hours</strong><p>Every Day · 12:00 PM – 11:00 PM</p></div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="How can we help?" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Write your message here..."></textarea>
+        </div>
+        <button type="submit" class="btn-gold full-width">Send Message</button>
+        <div class="form-success" id="contactSuccess">
+          <i class="fa-solid fa-circle-check"></i> Message sent! We'll be in touch soon.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Lumière</span>
+        <p>Where every moment tastes extraordinary.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#booking">Reserve</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Lumière Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
